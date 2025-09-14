@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+
+<html lang="ru"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>table.html</title>
+    <style>
+        :root {
+            --w: 1100px;
+            --h-top: 180px;
+            --h-bottom: 60px
+        }
+
+        body {
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            padding: 30px;
+            font-family: Arial,Helvetica,sans-serif
+        }
+
+        table {
+            width: var(--w);
+            border-collapse: collapse;
+            border-spacing: 0;
+            table-layout: fixed
+        }
+
+        td {
+            border: 1px solid #222;
+            padding: 6px;
+            box-sizing: border-box
+        }
+        
+        .c1 {
+            width: 40%
+        }
+
+        .c2 {
+            width: 40%
+        }
+
+        .c3 {
+            width: 40%
+        }
+
+        .c4 {
+            width: 40%
+        }
+
+        .rtop {
+            height: calc(var(--h-top) / 3)
+        }
+
+        .rbot {
+            height: var(--h-bottom)
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tbody><tr class="rtop">
+            <td class="c1" rowspan="3">&nbsp;</td>
+            <td class="c2">&nbsp;</td>
+            <td class="c3" rowspan="3">&nbsp;</td>
+            <td class="c4">&nbsp;</td>
+        </tr>
+        <tr class="rtop">
+            <td class="c2">&nbsp;</td>
+            <td class="c4">&nbsp;</td>
+        </tr>
+        <tr class="rtop">
+            <td class="c2">&nbsp;</td>
+            <td class="c4">&nbsp;</td>
+        </tr>
+
+        <tr class="rbot">
+            <td>&nbsp;</td>
+            <td colspan="2">&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+    </tbody></table>
+
+</body></html>
